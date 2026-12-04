@@ -1,0 +1,10 @@
+fastq/
+results_240419/
+results_250430/
+study/
+supplement/
+*.Rproj
+.Rproj.user/
+.Rhistory
+.RData
+.DS_Store
